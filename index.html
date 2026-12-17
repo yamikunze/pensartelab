@@ -1,250 +1,133 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pensarte | Laboratorio de Ideas - Agencia de Marketing & Estrategia</title>
-    <meta name="description" content="Viví la experiencia de un laboratorio donde la estrategia y la creatividad se fusionan para escalar tu negocio en Buenos Aires, Argentina.">
-    <link rel="canonical" href="https://pensarte.com.ar">
-    <!-- Tipografía Montserrat (Similar a Croogla Light) -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
-    <!-- Iconos FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<html lang="es-AR"><head><meta charset="utf-8">
+<title>Pensarte | Laboratorio de Ideas - Agencia de Marketing</title>
+<meta name="description" content="Agencia de marketing en Buenos Aires. Hacemos reels y contenido, tiendas online, páginas web y publicidad en Instagram y Facebook para pymes y emprendedores.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icono.svg">
+<link rel="canonical" href="https://pensarte.com.ar/">
+<style>
+@font-face{font-family:"Krona One";src:url(krona.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--v:#4D3B96;--v2:#3D2E7B;--c:#FDFADE;--n:#353535;--l:#CFC6F2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--c);color:var(--n);font:400 16px/1.6 Archivo,Verdana,sans-serif;font-stretch:125%;overflow-x:clip}
+h1,h2,h3{font-family:"Krona One",Verdana,sans-serif;font-weight:400;line-height:1.16;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.5vw,42px)}h3{font-size:20px}p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1200px;margin:auto;padding-inline:max(20px,4vw)}
+section{padding-block:clamp(64px,8vw,112px);position:relative}
+.lead{max-width:58ch;margin-top:16px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:6px;background:var(--v);color:var(--c);font-weight:650;text-align:center;text-decoration:none;transition:transform .2s}
+.wa-i{width:24px;height:24px;margin-right:10px;flex:none}.b:hover{transform:translateY(-2px)}.b.k{background:var(--c);color:var(--v)}
+:focus-visible{outline:3px solid var(--l);outline-offset:3px}
+.trazo{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:d 2.6s cubic-bezier(.5,0,.2,1) both}@keyframes d{from{stroke-dashoffset:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
 
-    <!-- Navegación -->
-    <nav style="padding: 15px 8%;">
-        <div class="logo-container">
-            <span class="logo-title">PENSARTE</span>
-            <span class="logo-subtitle">Laboratorio de Ideas</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#metodo">Servicios</a></li>
-            <li><a href="#esencia">Conocenos</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-            <li class="nav-audit"><a href="#diagnostico" class="audit-nav-btn">Diagnóstico Express</a></li>
-            <li style="display: flex; gap: 15px; margin-left: 20px;">
-                <a href="https://www.instagram.com/pensarte.laboratorio_deideas" target="_blank" style="font-size: 1.2rem; color: var(--primary-color);"><i class="fab fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/yamilakunze/" target="_blank" style="font-size: 1.2rem; color: var(--secondary-color);"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:hola@pensarte.com.ar" style="font-size: 1.2rem; color: var(--primary-color);"><i class="fas fa-envelope"></i></a>
-            </li>
-        </ul>
-    </nav>
+<style>
+header{position:sticky;top:0;z-index:9;background:var(--c);color:var(--n);box-shadow:0 1px 0 #e8e2b8}
+header .w{display:flex;align-items:center;gap:30px;height:76px}header img{height:58px;width:auto}.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--n)}.marca b{display:block;font:400 26px/1 "Krona One",Verdana,sans-serif}.marca small{display:block;white-space:nowrap;font-size:12.5px;letter-spacing:.16em;margin-top:5px}
+nav{display:flex;gap:28px;margin-left:auto}nav a{text-decoration:none;padding-block:12px}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .b{min-height:44px;padding:8px 22px}
+@media(max-width:820px){nav{display:none}header .b{margin-left:auto}header img{height:50px}.marca b{font-size:21px}.marca small{font-size:10.5px;letter-spacing:.06em}header .b{padding:8px 16px}}
+.hero{background:var(--v);color:var(--c);overflow:clip;padding-block:clamp(36px,5vw,72px) clamp(56px,7vw,96px)}
+.hero .w{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(31px,4.3vw,54px)}.hero p{font-size:18px;max-width:46ch;margin:22px 0 32px}
+.hero::before{content:"";position:absolute;inset:0;background:url(lamparitas.png) 0 0/320px;opacity:.1}.hero .w>*{position:relative}.foto img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 12%;border-radius:32px}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.foto img{aspect-ratio:1}}
+</style>
+<header><div class="w"><a class="marca" href="#inicio" aria-label="Pensarte, laboratorio de ideas. Ir al inicio"><img src="icono.svg" alt=""><span><b>Pensarte</b><small>Laboratorio de ideas</small></span></a>
+<nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#yami">Conocenos</a></nav><a class="b" href="#contacto">Escribime</a></div></header>
+<main>
+<section class="hero" id="inicio">
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Viví la experiencia de <strong>Pensarte</strong></h1>
-                <p class="hero-subtitle">Somos más que una agencia de marketing. <strong>Somos un laboratorio de ideas</strong>, donde la estrategia y la creatividad se fusionan para escalar tu negocio.</p>
-                <a href="#contacto" class="cta-button">Agendar Consultoría</a>
-            </div>
-            <div class="hero-image-container">
-                <div class="hero-photo-frame">
-                    <!-- ACÁ VA TU FOTO -->
-                    <img src="tufoto.PNG" alt="Yami Kunze - Fundadora" onerror="this.src='https://via.placeholder.com/400x500?text=Tu+Foto+Aquí'">
-                </div>
-            </div>
-        </div>
-    </section>
+<div class="w"><div><h1>Marketing pensado por alguien que sabe vender</h1>
+<p>Soy Yami. Pasé 20 años en ventas antes de dedicarme al marketing. Con mi equipo hacemos que tu tienda, tus reels y tus anuncios lleguen a los clientes que buscás.</p>
+<a class="b k wa" href="https://wa.me/5491124509399"><svg class="wa-i" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path transform="translate(9.4 9.4) scale(.55)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Hablemos</a></div>
+<div class="foto"><img src="yami.jpg" alt="Yami, fundadora de Pensarte, sentada en un sillón con su perro"></div></div></section>
 
-    <!-- Servicios (El Método del Lab) -->
-    <section class="section services" id="metodo">
-        <div class="section-title">
-            <p style="color: #333; font-weight: 700;">NUESTROS SERVICIOS</p>
-            <h2 style="color: var(--secondary-color);">SERVICIOS DEL LABORATORIO</h2>
-            <p style="max-width: 900px; margin: 20px auto; color: #222; text-transform: none; letter-spacing: normal; font-size: 1.25rem; font-weight: 500; line-height: 1.6;">Somos un grupo interdisciplinario de especialistas en <strong>marketing, pauta publicitaria, desarrollo web, diseño UX/UI, community manager y producción de contenido</strong>. Trabajamos de forma integrada en nuestro laboratorio para desarrollar estrategias que fusionan creatividad y análisis, garantizando resultados que potencian a cada marca.</p>
-        </div>
-        <div class="services-container" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-mobile-alt" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Redes Sociales</h3>
-                <p style="color: #333;">Posteos, reels, estrategia, textos y publicación.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-bullhorn" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Publicidad Digital</h3>
-                <p style="color: #333;">Google Ads, Meta, LinkedIn, TikTok.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-pen-nib" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Diseño Gráfico & Branding</h3>
-                <p style="color: #333;">Creación de nombre e Identidad Visual, logotipos, manual de marca, brochures, packaging, cartelería.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-filter" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Automatización & Funnel</h3>
-                <p style="color: #333;">CRM, Bots, IA, mails, ERP, seguimiento, lead nurturing, Pixel, GA4.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-shopping-bag" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">MercadoLibre</h3>
-                <p style="color: #333;">Usuario, publicaciones, diseño de plantillas, edición de clips, optimización de la descripción y el título, posicionamiento.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-laptop-code" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Web & E-commerce</h3>
-                <p style="color: #333;">Diseño, SEO, landing pages, Tiendanube, WooCommerce, Magento, Prestashop, carga de productos, mantenimientos mensuales, backup.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-camera-retro" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Creación de Contenidos</h3>
-                <p style="color: #333;">Blog SEO, redacción estratégica, email marketing, edición de fotos y videos.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon"><i class="fas fa-chart-line" style="color: var(--secondary-color);"></i></div>
-                <h3 style="color: #111;">Informes & Consultoría</h3>
-                <p style="color: #333;">Análisis, seguimiento, propuestas, mejoras y recomendaciones.</p>
-            </div>
-        </div>
-    </section>
+<style>
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px}
+.reel{aspect-ratio:9/16;border-radius:24px;background:var(--v);color:var(--c);padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
+.reel:nth-child(2){background:var(--n)}.reel:nth-child(3){background:var(--l);color:var(--v2)}.reel:nth-child(4){background:var(--v2)}
+.reel svg{width:52px}.reel b{font:400 17px/1.3 "Krona One",Verdana,sans-serif;display:block;margin-bottom:6px}
+.caso{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:18px;padding:clamp(26px,4vw,48px);border-radius:24px;background:var(--n);color:var(--c);text-decoration:none}
+.caso h3{font-size:clamp(24px,2.6vw,32px);margin:8px 0 14px}.et{font-size:14px;color:var(--l)}.ver{display:inline-block;margin-top:22px;font-weight:650;border-bottom:2px solid var(--l);padding-bottom:3px}
+.caso:hover .ver{border-color:var(--c)}.pant{position:relative;padding:0 6% 9% 0}
+.pc{border-radius:10px;border:6px solid #1f1f1f;box-shadow:0 18px 40px #0006}.cel{position:absolute;right:0;bottom:0;width:26%;border-radius:16px;border:5px solid #1f1f1f;box-shadow:0 14px 30px #0008}
+.nota{font-size:14px;margin-top:18px}
+@media(max-width:820px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(20px,4vw));padding-inline:max(20px,4vw);scroll-padding-inline:20px}.reel{flex:0 0 min(64vw,250px);scroll-snap-align:start}}
+@media(max-width:760px){.caso{grid-template-columns:1fr}}
+</style>
+<section id="trabajos" style="background:#fff"><div class="w"><h2>Mirá lo que hacemos</h2><p class="lead">Tiendas, páginas web y contenido que armamos para marcas como la tuya.</p>
+<a class="caso" href="https://hidroventsrl.com.ar/"><div class="txt"><p class="et">Tienda online · Tiendanube</p><h3>Hidrovent SRL</h3><p>Diseño y desarrollo de la tienda de una casa de bombas de agua de CABA: catálogo por categorías, marcas oficiales, reseñas de Google y consultas directas por WhatsApp.</p><span class="ver">Ver la tienda →</span></div><div class="pant"><img class="pc" src="hidrovent-pc.jpg" alt="Inicio de la tienda online de Hidrovent en computadora" loading="lazy"><img class="cel" src="hidrovent-cel.jpg" alt="Tienda de Hidrovent en celular" loading="lazy"></div></a>
+</div></section>
 
-    <!-- Auditoría Express (El Gancho) -->
-    <section class="section audit-lab" id="diagnostico">
-        <div class="audit-container">
-            <div class="audit-header">
-                <span class="badge">NUEVO</span>
-                <h2>Laboratorio de Diagnóstico Express</h2>
-                <p>Obtené un reporte inicial de tu marca en 30 segundos. Nuestra IA analizará tu nivel de autoridad digital.</p>
-            </div>
-            
-            <div class="audit-card" id="audit-form-container">
-                <div class="audit-step" id="step-1">
-                    <div class="input-group">
-                        <label><i class="fab fa-instagram"></i> Tu usuario de Instagram</label>
-                        <input type="text" id="audit-ig" placeholder="@tu.marca" required>
-                    </div>
-                    <div class="input-group">
-                        <label><i class="fas fa-briefcase"></i> ¿A qué se dedica tu negocio?</label>
-                        <select id="audit-sector">
-                            <option value="salud">Salud & Bienestar</option>
-                            <option value="servicios">Servicios Profesionales</option>
-                            <option value="ecommerce">E-commerce / Retail</option>
-                            <option value="otro">Otro</option>
-                        </select>
-                    </div>
-                    <div class="input-group">
-                        <label><i class="fas fa-exclamation-triangle"></i> ¿Cuál es tu mayor problema hoy?</label>
-                        <select id="audit-problem">
-                            <option value="leads">Me llegan muchos mensajes pero no vendo</option>
-                            <option value="seguidores">Tengo pocos seguidores / poca interacción</option>
-                            <option value="identidad">Mi marca se ve poco profesional o "barata"</option>
-                            <option value="tiempo">No tengo tiempo para generar contenido real</option>
-                        </select>
-                    </div>
+<style>
+#servicios{background:var(--c)}
+.serv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.serv article{border-radius:24px;padding:26px;background:#fff}.serv article:nth-child(-n+4){background:var(--v);color:var(--c)}
+.serv h3{font-size:17px}.serv p{margin-top:10px;font-size:15px}
+@media(max-width:980px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.serv{grid-template-columns:1fr}}
+</style>
+<section id="servicios"><div class="w"><h2>Servicios del laboratorio</h2>
+<p class="lead">Somos un grupo interdisciplinario de especialistas en marketing, pauta publicitaria, desarrollo web, diseño UX/UI, community manager y producción de contenido. Trabajamos de forma integrada en nuestro laboratorio para desarrollar estrategias que fusionan creatividad y análisis, y que potencian a cada marca.</p>
+<div class="serv"><article><h3>Redes Sociales</h3><p>Posteos, reels, estrategia, textos y publicación.</p></article><article><h3>Creación de Contenidos</h3><p>Blog SEO, redacción estratégica, email marketing, edición de fotos y videos.</p></article><article><h3>Web & E-commerce</h3><p>Diseño, SEO, landing pages, Tiendanube, WooCommerce, Magento, Prestashop, carga de productos, mantenimientos mensuales, backup.</p></article><article><h3>Publicidad Digital</h3><p>Google Ads, Meta, LinkedIn, TikTok.</p></article><article><h3>Diseño Gráfico & Branding</h3><p>Creación de nombre e Identidad Visual, logotipos, manual de marca, brochures, packaging, cartelería.</p></article><article><h3>Automatización & Funnel</h3><p>CRM, Bots, IA, mails, ERP, seguimiento, lead nurturing, Pixel, GA4.</p></article><article><h3>MercadoLibre</h3><p>Usuario, publicaciones, diseño de plantillas, edición de clips, optimización de la descripción y el título, posicionamiento.</p></article><article><h3>Informes & Consultoría</h3><p>Análisis, seguimiento, propuestas, mejoras y recomendaciones.</p></article></div></div></section>
 
-                    <button onclick="startAudit()" class="cta-button gold">Iniciar Escaneo IA</button>
-                </div>
+<style>
+#elegirnos{background:#fff;text-align:center}
+blockquote{margin:0 auto;max-width:860px;font:400 clamp(21px,2.6vw,31px)/1.4 "Krona One",Verdana,sans-serif;color:var(--v)}
+blockquote+p{margin-top:28px;font-weight:650}blockquote+p span{display:block;font-weight:400}
+#elegirnos h2{font-size:18px;margin-bottom:26px;font-family:inherit;font-weight:650}
+</style>
+<section id="elegirnos"><div class="w"><h2>¿Por qué elegirnos?</h2>
+<blockquote>“En nuestro laboratorio no usamos recetas fijas. Desarrollamos una fórmula única para cada proyecto, fusionando datos con creatividad disruptiva.”</blockquote>
+<p>Yami Kunze<span>Fundadora y Directora Estratégica</span></p></div></section>
 
-                <!-- Pantalla de Carga -->
-                <div class="audit-loading" id="audit-loading" style="display: none;">
-                    <div class="loader-container">
-                        <div class="loader"></div>
-                        <div class="loader-glow"></div>
-                    </div>
-                    <p id="loading-text">Conectando con el Laboratorio...</p>
-                </div>
+<style>
+#yami{background:var(--n);color:var(--c)}#yami p{font-size:17px;max-width:68ch}#yami p+p{margin-top:16px}#yami h2{margin-bottom:28px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);margin-top:44px;padding-top:40px;border-top:2px solid #5a5a5a}.dos h3{margin-bottom:14px;color:var(--l)}
+@media(max-width:760px){.dos{grid-template-columns:1fr}}
+.pasos{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;position:relative}
+.pasos li::before{content:"";display:block;width:26px;height:26px;border-radius:50%;background:var(--c);border:7px solid var(--v);margin-bottom:20px;position:relative}
+.pasos::before{content:"";position:absolute;left:0;right:0;top:17px;height:6px;border-radius:9px;background:var(--v)}
+.pasos p{margin-top:10px}
+@media(max-width:760px){.pasos{grid-template-columns:1fr;gap:30px}.pasos::before{left:17px;right:auto;top:6px;bottom:90px;width:6px;height:auto}.pasos li{padding-left:50px}.pasos li::before{position:absolute;left:0}}
+</style>
+<section id="yami"><div class="w"><h2>Nuestra esencia</h2>
+<p>Nacimos en el área comercial, ahí donde los tiempos queman y la necesidad de vender es real. Durante años vimos ideas increíbles frenadas por no saber cómo mostrarse o por falta de una estrategia de marketing clara.</p>
+<p>En Pensarte, no miramos desde afuera: nos involucramos hasta entender el ADN de lo que hacés. Nuestra misión es generar ese match perfecto entre la empresa, el producto y su cliente ideal. No planificamos desde métricas vacías ni creamos desde ideas abstractas; lo hacemos desde la experiencia real de saber lo que es estar de los dos lados de “el mostrador”.</p>
+<div class="dos"><div><h3>Nuestro propósito</h3><p>Venimos a desmitificar la vieja idea de que el marketing crea necesidades. Para nosotros, es el puente que permite a las empresas brindar soluciones reales mediante posicionamiento SEO y campañas de Performance. Somos el aliado que necesitás en medio de la vorágine digital.</p></div>
+<div><h3>Hacia dónde vamos</h3><p>En un mundo saturado de automatizaciones despersonalizadas, nuestro objetivo es recuperar el contacto cara a cara, aunque haya una pantalla en el medio. Usamos todas las herramientas que la tecnología nos brinda hoy para potenciar este vínculo y optimizar el crecimiento de marca.</p><p>Queremos liderar la vuelta a lo auténtico, donde los resultados económicos son la consecuencia real de haber conectado realmente con las personas.</p></div></div></div></section>
 
-                <!-- Resultado del Reporte -->
-                <div class="audit-result" id="audit-result" style="display: none;">
-                    <!-- Se llena con JS -->
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="como" style="background:#fff"><div class="w"><h2>Cómo trabajamos</h2><ol class="pasos">
+<li><h3>Nos contás</h3><p>Charlamos sobre tu negocio, qué vendés y qué te está costando.</p></li>
+<li><h3>Te proponemos</h3><p>Te decimos qué haríamos primero, cuánto sale y por qué.</p></li>
+<li><h3>Arrancamos</h3><p>Hacemos el trabajo, te mostramos cómo viene y ajustamos con vos.</p></li></ol></div></section>
 
-    <!-- Por qué elegirnos (La Fórmula) -->
-    <section class="section why-us">
-        <div class="formula-box">
-            <h2>¿Por qué elegirnos?</h2>
-            <p style="margin-bottom: 30px;">"En nuestro laboratorio no usamos recetas fijas. Desarrollamos una fórmula única para cada <strong>proyecto</strong>, fusionando datos con creatividad disruptiva."</p>
-            <div class="signature" style="margin-top: 20px;">
-                <p style="font-size: 1.4rem; font-weight: 900; letter-spacing: 2px; font-style: normal; margin-bottom: 5px;">Yami Kunze</p>
-                <p style="font-size: 0.9rem; font-weight: 400; text-transform: uppercase; letter-spacing: 4px; font-style: normal; opacity: 0.9;">Fundadora y Directora Estratégica</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Nuestra Esencia (Storytelling) -->
-    <section class="section essence" id="esencia">
-        <div class="essence-container" style="display: block; text-align: center; max-width: 900px;">
-            <div class="essence-text">
-                <div class="pet-friendly-badge" style="margin: 0 auto 20px;">
-                    <i class="fas fa-paw"></i>
-                    <span>Laboratorio Pet Friendly</span>
-                </div>
-                <h2 style="color: var(--primary-color);">Nuestra Esencia</h2>
-                <p>Nacimos en el área comercial, ahí donde los tiempos queman y la necesidad de vender es real. Durante años vimos ideas increíbles frenadas por no saber cómo mostrarse o por falta de una estrategia de marketing clara.</p>
-                <p style="margin-top: 15px;">En <strong>Pensarte</strong>, no miramos desde afuera: nos involucramos hasta entender el ADN de lo que hacés. Nuestra misión es generar ese match perfecto entre la empresa, el producto y su cliente ideal. No planificamos desde métricas vacías ni creamos desde ideas abstractas; lo hacemos <span style="font-weight: 600;">desde la experiencia real de saber lo que es estar de los dos lados de "el mostrador"</span>.</p>
-                
-                <div class="essence-grid" style="text-align: left;">
-                    <div class="essence-item">
-                        <h3>Nuestro Propósito</h3>
-                        <p>Venimos a desmitificar la vieja idea de que el marketing crea necesidades. Para nosotros, es el puente que permite a las empresas brindar soluciones reales mediante <strong>posicionamiento SEO</strong> y <strong>campañas de Performance</strong>. Somos el aliado que necesitás en medio de la vorágine digital.</p>
-                    </div>
-                    <div class="essence-item">
-                        <h3>Hacia dónde vamos</h3>
-                        <p>En un mundo saturado de automatizaciones despersonalizadas, nuestro objetivo es recuperar el contacto cara a cara, aunque haya una pantalla en el medio. Usamos todas las herramientas que la tecnología nos brinda hoy para <strong>potenciar este vínculo</strong> y optimizar el <strong>crecimiento de marca</strong>.</p>
-                        <p style="margin-top: 10px; font-weight: 600; color: var(--primary-color);">Queremos liderar la vuelta a lo auténtico, donde los resultados económicos son la consecuencia real de haber conectado realmente con las personas.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contacto -->
-    <section class="section" id="contacto">
-        <div class="contact-container">
-            <div class="contact-info">
-                <h2>¿Listo para un nuevo desafío?</h2>
-                <p>Dejanos tus datos y un especialista del laboratorio se pondrá en contacto para analizar tu caso.</p>
-                <div class="floating-icons-container">
-                    <img src="fotociudad.png" alt="Yami Kunze - Pensarte" class="main-photo">
-                    <!-- Íconos Flotantes de Sectores -->
-                    <div class="floating-icon icon-1" title="Angelo Sport">
-                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-                            <path d="M6,2 L8,8 L16,8 L18,2 L22,2 L20,22 L4,22 L2,2 L6,2 Z M8,10 L6,20 L18,20 L16,10 L8,10 Z" />
-                        </svg>
-                    </div> <!-- Angelo (Malla Enteriza) -->
-                    <div class="floating-icon icon-2"><i class="fas fa-concierge-bell"></i></div> <!-- Aguas Coloradas -->
-                    <div class="floating-icon icon-3"><i class="fas fa-balance-scale"></i></div> <!-- Glass -->
-                    <div class="floating-icon icon-4"><i class="fas fa-tint"></i></div> <!-- Hidrovent -->
-                    <div class="floating-icon icon-5"><i class="fas fa-glasses"></i></div> <!-- Ilusiones -->
-                    <div class="floating-icon icon-6"><i class="fas fa-plus-square"></i></div> <!-- Integrar -->
-                    <div class="floating-icon icon-7"><i class="fas fa-tools"></i></div> <!-- Mader -->
-                </div>
-                <div style="margin-top: 25px; display: flex; align-items: center; gap: 10px; color: var(--secondary-color); font-weight: 700;">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:hola@pensarte.com.ar" style="color: inherit; text-decoration: none;">hola@pensarte.com.ar</a>
-                </div>
-            </div>
-            <div class="contact-form">
-                <form name="Consulta pensarte" method="POST" netlify>
-                    <input type="hidden" name="form-name" value="Consulta pensarte">
-                    <input type="text" name="nombre" placeholder="Nombre completo" required>
-                    <input type="email" name="email" placeholder="Email" required>
-                    <input type="tel" name="telefono" placeholder="Teléfono de contacto (ej: +54...)" required>
-                    <input type="text" name="empresa" placeholder="Empresa / Sector" required>
-                    <textarea name="mensaje" placeholder="¿Cuál es tu idea o proyecto?" rows="5" required></textarea>
-                    <button type="submit" class="cta-button" style="border:none;">Enviar Consulta</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Pensarte: Laboratorio de Ideas. Todos los derechos reservados.</p>
-        <p style="margin-top: 10px; font-size: 0.75rem; opacity: 0.8;">Buenos Aires, Argentina</p>
-    </footer>
-
-    <!-- Botón WhatsApp Flotante -->
-    <a href="https://wa.me/541124509399?text=Hola!%20Vengo%20de%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta.%20Estoy%20interesada%20en%20una%20auditor%C3%ADa%20o%20consultor%C3%ADa.%20Me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n." class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-
-    <!-- Lógica de Auditoría -->
-    <script src="audit.js"></script>
-</body>
-</html>
+<style>
+#contacto{background:var(--v);color:var(--c);overflow:clip}#contacto::before{content:"";position:absolute;inset:0;background:url(lamparitas.png) 0 0/320px;opacity:.1}
+#contacto .w{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+form{background:var(--c);color:var(--n);border-radius:28px;padding:clamp(24px,3vw,38px);display:grid;gap:18px}
+label{display:grid;gap:7px;font-weight:650}input,textarea{font:inherit;font-weight:400;color:inherit;background:#fff;border:2px solid var(--v);border-radius:14px;padding:12px 14px;width:100%}textarea{min-height:110px;resize:vertical}
+.dat{margin-top:28px;display:grid;gap:4px;justify-items:start}.dat a{padding-block:8px;overflow-wrap:anywhere}
+footer{background:var(--n);color:var(--c);padding-block:34px}footer .w{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}footer img{height:56px;width:auto}
+@media(max-width:760px){#contacto .w{grid-template-columns:1fr}}
+</style>
+<section id="contacto"><div class="w"><div><h2>Contame qué estás vendiendo</h2><p class="lead">Completá estos datos y se abre WhatsApp con el mensaje listo para mandar.</p>
+<div class="dat"><a href="mailto:hola@pensarte.com.ar">hola@pensarte.com.ar</a><a href="https://www.instagram.com/pensarte.laboratorio_deideas">Instagram</a><a href="https://www.linkedin.com/in/yamilakunze/">LinkedIn</a></div></div>
+<form id="f"><label for="nombre">Tu nombre<input id="nombre" autocomplete="name"></label><label for="negocio">Tu negocio<input id="negocio" autocomplete="organization"></label><label for="idea">¿En qué te ayudamos?<textarea id="idea"></textarea></label><a class="b" id="enviar" href="https://wa.me/5491124509399"><svg class="wa-i" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.5 12.5 0 0 0 5.2 22.3L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path transform="translate(9.4 9.4) scale(.55)" fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>Hablemos</a></form></div></section>
+</main>
+<footer><div class="w"><img src="logo-crema.svg" alt="Pensarte, laboratorio de ideas"><p>© 2026 Pensarte. Buenos Aires, Argentina.</p></div></footer>
+<script>
+{
+// Número de WhatsApp: se cambia solo acá
+const WA='5491124509399';
+const $=i=>document.getElementById(i),link=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('.wa').forEach(a=>a.href=link('¡Hola, Yami! Vengo de la web de Pensarte y quiero contarte mi proyecto.'));
+const upd=()=>{const n=$('nombre').value.trim(),g=$('negocio').value.trim(),d=$('idea').value.trim();
+$('enviar').href=link(`¡Hola, Yami! Vengo de la web de Pensarte.${n?` Soy ${n}.`:''}${g?` Mi negocio: ${g}.`:''}${d?` ${d}`:''}`)};
+$('f').addEventListener('input',upd);$('f').addEventListener('submit',e=>e.preventDefault());upd();
+}
+</script>
+</body></html>
